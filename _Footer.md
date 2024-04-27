@@ -1,0 +1,1 @@
+[test](https://github.com/Theneillsaaco/CSharpIntemedio/wiki/Pratica-2-SRP)
