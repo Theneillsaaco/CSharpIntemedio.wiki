@@ -20,4 +20,4 @@
 
 ### *  Imprimir datos
 
-### y por eso no cumple El pricipio srp
+## y por eso no cumple El pricipio SRP
