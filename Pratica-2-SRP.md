@@ -9,18 +9,18 @@ _Imagen promocionada por el profesor Francis Ramirez_
 
 ### 1. Almacenar datos de la persona:
 
-### * Nombre 
+* ### Nombre 
 
-### *  edad
+* ### edad
 
-### *  Direcion
+* ### Direcion
 
-### *  Correo eletronico
+* ### Correo eletronico
 
 ### 2. Realizar acciones:
 
-### *  Enviar correo electronico
+* ### Enviar correo electronico
 
-### *  Imprimir datos
+* ### Imprimir datos
 
 ## Y por eso no cumple el pricipio SRP
