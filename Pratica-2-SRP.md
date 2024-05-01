@@ -19,3 +19,5 @@
 ### *  Enviar correo electronico
 
 ### *  Imprimir datos
+
+y por eso no cumple El pricipio srp
