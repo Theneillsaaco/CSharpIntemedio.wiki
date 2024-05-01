@@ -23,4 +23,4 @@ Imagen promocionada por el profesor Francis Ramirez
 
 ### *  Imprimir datos
 
-## Y por eso no cumple El pricipio SRP
+## Y por eso no cumple el pricipio SRP
